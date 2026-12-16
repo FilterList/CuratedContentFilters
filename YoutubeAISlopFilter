@@ -1,4 +1,4 @@
-! Title: CCF/YoutubeAIContentFilter
+! Title: CCF/YoutubeAISlopFilter
 ! Expires: 12 hours
 ! Search Result Removals
 youtube.com##yt-lockup-view-model a:matches-attr(href="/@(timeory|MARVELINSYDER2.0|ScreenSecrets9919)/i"):upward(yt-lockup-view-model)
