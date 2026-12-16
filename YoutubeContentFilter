@@ -4,3 +4,6 @@
 youtube.com###dismissible [id="channel-info"] a:matches-attr(href="/@(linustechtips|TheBurntPeanut|AndroidAddicts|AsmonTV|asmongoldtv|asmongoldclips|asmontv|HasanAbi|MMOByte|MartinJohnsonOffGridLiving|nyaraVT|DSPTriesItMemology101)/i"):upward(#dismissible)
 youtube.com##ytd-grid-channel-renderer a[id="channel-info"]:matches-attr(href="/@(linustechtips|TheBurntPeanut|AndroidAddicts|AsmonTV|asmongoldtv|asmongoldclips|asmontv|HasanAbi|MMOByte|MartinJohnsonOffGridLiving|nyaraVT|DSPTriesItMemology101)/i"):upward(ytd-grid-channel-renderer)
 youtube.com##ytd-channel-renderer a[id="main-link"]:matches-attr(href="/@(linustechtips|TheBurntPeanut|AndroidAddicts|AsmonTV|asmongoldtv|asmongoldclips|asmontv|HasanAbi|MMOByte|MartinJohnsonOffGridLiving|nyaraVT|DSPTriesItMemology101)/i"):upward(ytd-channel-renderer)
+!
+youtube.com##yt-lockup-view-model a:matches-attr(href="/@(linustechtips|TheBurntPeanut|AndroidAddicts|AsmonTV|asmongoldtv|asmongoldclips|asmontv|HasanAbi|MMOByte|MartinJohnsonOffGridLiving|nyaraVT|DSPTriesItMemology101)/i"):upward(yt-lockup-view-model)
+youtube.com##yt-lockup-view-model yt-content-metadata-view-model div span:has-text(/Techterminal_69|RealCriticalReviews|theBrutalReviews|howtothomasyt|9ktech|WorthBuying5|earbux|tech-gadgets123|vcrtechworld|budshow/i):upward(yt-lockup-view-model)
