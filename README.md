@@ -2,6 +2,9 @@
 This list is entirely ***bias*** base on what I want to see on certain platforms.
 
 ```
+https://raw.githubusercontent.com/FilterList/CuratedContentFilters/refs/heads/main/BirdAISlopPostersFilter
+```
+```
 https://raw.githubusercontent.com/FilterList/CuratedContentFilters/refs/heads/main/BirdContentRemoveList
 ```
 ```
