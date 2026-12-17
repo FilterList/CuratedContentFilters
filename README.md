@@ -19,3 +19,6 @@ https://raw.githubusercontent.com/FilterList/CuratedContentFilters/refs/heads/ma
 ```
 https://raw.githubusercontent.com/FilterList/CuratedContentFilters/refs/heads/main/YoutubeSearchResultFilters
 ```
+```
+https://raw.githubusercontent.com/FilterList/CuratedContentFilters/refs/heads/main/YoutubeAISlopFilter
+```
